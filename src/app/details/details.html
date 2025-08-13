@@ -1,0 +1,17 @@
+
+@if (this.work()) 
+{
+    <p>Description</p>
+
+    @if (typeof(this.work()?.description) === typeof {}) 
+    {
+        <p>{{this.work()?.description.value | json}}</p>
+    }
+    @else {
+        <p>{{this.work()?.description | json}}</p>
+    }
+    
+}
+@else {
+    <p>Loading...</p>
+}
