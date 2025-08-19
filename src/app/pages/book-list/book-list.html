@@ -1,0 +1,9 @@
+<ul>
+@for (work of works(); track $index) 
+  {
+    <li><button (click)="toDetails(work.key)">Details</button> - {{work.title}}</li> 
+  }
+</ul>
+
+<router-outlet></router-outlet>
+
