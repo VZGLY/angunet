@@ -27,11 +27,8 @@ export class Details implements OnInit {
   }
 
   refresh(){
-    this._id = this._activatedRoute.snapshot.params["id"]
-    this._libService.getDetails(this._id).subscribe({
-      next : (data) => {
-        this.work.set(data)
-      }
-    })
+
+    this.work.set(this._activatedRoute.snapshot.data['detail'])
+
   }
 }

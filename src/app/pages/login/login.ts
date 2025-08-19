@@ -1,9 +1,11 @@
 import { Component, inject } from '@angular/core';
 import { LogService } from '../../services/log-service';
+import { ButtonModule } from 'primeng/button';
+import { ProgressSpinnerModule } from 'primeng/progressspinner';
 
 @Component({
   selector: 'app-login',
-  imports: [],
+  imports: [ButtonModule, ProgressSpinnerModule],
   templateUrl: './login.html',
   styleUrl: './login.scss'
 })

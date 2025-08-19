@@ -1,1 +1,5 @@
-<button>{{(_logService.isLogged ? 'Disconnect' : 'Connect')}}</button>
+<button (click)="changeLog()">{{(_logService.isLogged ? 'Disconnect' : 'Connect')}}</button>
+
+<p-button [label]="(_logService.isLogged ? 'Disconnect' : 'Connect')"></p-button>
+
+<p-progress-spinner/>

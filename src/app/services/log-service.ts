@@ -16,4 +16,8 @@ export class LogService {
   clearToken(){
     localStorage.removeItem("token")
   }
+
+  getToken(){
+    return localStorage.getItem("token")
+  }
 }
