@@ -28,6 +28,6 @@ export class BookList implements OnInit {
   } 
 
   toDetails(id : string){
-    this._router.navigate(['details', id], {skipLocationChange : false})
+    this._router.navigate(['book','details', id], {skipLocationChange : false})
   }
 }
